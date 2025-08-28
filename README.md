@@ -1,4 +1,12 @@
 ## Hi there 👋
+### *CODE* every day! 🔥
+
+![header](https://capsule-render.vercel.app/api?type=rounded&color=gradient&height=150&section=header&text=LOVE%20COMPUTER&fontSize=50)
+
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+![PYTHON](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![UNITY](https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white)
 
 <!--
 **unityKB/unityKB** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
